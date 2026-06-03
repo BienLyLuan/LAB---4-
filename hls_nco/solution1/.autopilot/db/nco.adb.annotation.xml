@@ -1,0 +1,7 @@
+<annotationInfo>
+<annotationInfo>
+<item  id="14" filename="nco.cpp" linenumber="430" name="p_Val2_1" contextFuncName="nco" moduleName="nco" rtlName="p_Val2_1_fu_67_p2" latency="0" BRAM="-1" DSP="-1" FF="0" LUT="23" fileDirectory="C:\Users\ADMIN\.Xilinx"><\/item>
+<item  id="16" filename="nco.cpp" linenumber="432" name="address_V" contextFuncName="nco" moduleName="nco" rtlName="address_V_fu_79_p4" latency="0" BRAM="-1" DSP="-1" FF="-1" LUT="-1" fileDirectory="C:\Users\ADMIN\.Xilinx"><\/item>
+<item  id="17" filename="nco.cpp" linenumber="434" name="tmp_2" contextFuncName="nco" moduleName="nco" rtlName="tmp_2_fu_89_p1" latency="0" BRAM="-1" DSP="-1" FF="-1" LUT="-1" fileDirectory="C:\Users\ADMIN\.Xilinx"><\/item>
+<\/annotationInfo>
+</annotationInfo>

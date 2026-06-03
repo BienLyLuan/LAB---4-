@@ -1,0 +1,60 @@
+// ==============================================================
+// File generated on Wed Jun 03 05:29:39 +0700 2026
+// Vivado(TM) HLS - High-Level Synthesis from C, C++ and SystemC v2018.3 (64-bit)
+// SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+// IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+// Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+// ==============================================================
+/***************************** Include Files *********************************/
+#include "xnco.h"
+
+/************************** Function Implementation *************************/
+#ifndef __linux__
+int XNco_CfgInitialize(XNco *InstancePtr, XNco_Config *ConfigPtr) {
+    Xil_AssertNonvoid(InstancePtr != NULL);
+    Xil_AssertNonvoid(ConfigPtr != NULL);
+
+    InstancePtr->Axilites_BaseAddress = ConfigPtr->Axilites_BaseAddress;
+    InstancePtr->IsReady = XIL_COMPONENT_IS_READY;
+
+    return XST_SUCCESS;
+}
+#endif
+
+u32 XNco_Get_sine_sample_V(XNco *InstancePtr) {
+    u32 Data;
+
+    Xil_AssertNonvoid(InstancePtr != NULL);
+    Xil_AssertNonvoid(InstancePtr->IsReady == XIL_COMPONENT_IS_READY);
+
+    Data = XNco_ReadReg(InstancePtr->Axilites_BaseAddress, XNCO_AXILITES_ADDR_SINE_SAMPLE_V_DATA);
+    return Data;
+}
+
+u32 XNco_Get_sine_sample_V_vld(XNco *InstancePtr) {
+    u32 Data;
+
+    Xil_AssertNonvoid(InstancePtr != NULL);
+    Xil_AssertNonvoid(InstancePtr->IsReady == XIL_COMPONENT_IS_READY);
+
+    Data = XNco_ReadReg(InstancePtr->Axilites_BaseAddress, XNCO_AXILITES_ADDR_SINE_SAMPLE_V_CTRL);
+    return Data & 0x1;
+}
+
+void XNco_Set_step_size_V(XNco *InstancePtr, u32 Data) {
+    Xil_AssertVoid(InstancePtr != NULL);
+    Xil_AssertVoid(InstancePtr->IsReady == XIL_COMPONENT_IS_READY);
+
+    XNco_WriteReg(InstancePtr->Axilites_BaseAddress, XNCO_AXILITES_ADDR_STEP_SIZE_V_DATA, Data);
+}
+
+u32 XNco_Get_step_size_V(XNco *InstancePtr) {
+    u32 Data;
+
+    Xil_AssertNonvoid(InstancePtr != NULL);
+    Xil_AssertNonvoid(InstancePtr->IsReady == XIL_COMPONENT_IS_READY);
+
+    Data = XNco_ReadReg(InstancePtr->Axilites_BaseAddress, XNCO_AXILITES_ADDR_STEP_SIZE_V_DATA);
+    return Data;
+}
+
